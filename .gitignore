@@ -1,0 +1,12 @@
+# node_modules: donde están las dependencias
+node_modules/
+
+# archivos temporales
+*.log
+.env
+
+# carpeta de sistema (VS Code)
+.vscode/
+
+# otros
+.DS_Store

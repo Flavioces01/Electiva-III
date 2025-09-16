@@ -1,0 +1,89 @@
+
+body {
+  background: linear-gradient(135deg, #dedfe1 0%, #878f9b 100%);
+  font-family: 'Segoe UI', Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+
+.container-textos {
+  text-align: center;
+  margin-top: 40px;
+  margin-bottom: 30px;
+}
+
+.container-textos h1 {
+  font-size: 2.5rem;
+  color: #062964;
+  margin-bottom: 10px;
+}
+
+.container-textos p {
+  font-size: 1.2rem;
+  color: #333;
+}
+
+
+.container {
+  background: #fff;
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 16px rgba(42, 82, 152, 0.15);
+}
+
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  color: #2a5298;
+  font-weight: 500;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 9px 10px;
+  border: 1px solid #bfc9d4;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+input:focus {
+  border-color: #2a5298;
+  outline: none;
+}
+
+
+.error-mensaje {
+  color: #d32f2f;
+  font-size: 0.95rem;
+  margin-top: 3px;
+  min-height: 18px;
+}
+
+
+button[type="submit"] {
+  width: 100%;
+  padding: 10px 0;
+  background: linear-gradient(90deg, #2a5298 0%, #1e3c72 100%);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button[type="submit"]:hover {
+  background: linear-gradient(90deg, #1e3c72 0%, #2a5298 100%);
+}
